@@ -1,0 +1,8 @@
+<div *ngFor = "let i of lista">
+    <div (click)="clicknieto(i.id)" style="cursor: pointer;">
+        {{i.imie}}
+        <div *ngIf = "i.czy">
+            {{i.opis}}
+        </div>
+    </div>
+</div>
